@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #606c38;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.header {
+  text-align: center;
+  padding: 20px;
+  border: 2px solid black;
+  width: 100%;
+  max-width: 1000px;
+}
+header img {
+    display:block;
+    margin: 10px auto;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    color: brown;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    padding: 0;
+}
+.navegacion li a {
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+    
+}
+
+.contenedor {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    gap: 20px;
+    padding: 20px;
+}
+.noticia {
+    flex: 1;
+    background-color: white;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+.footer {
+    border: 3px solid black;
+    width: 100%;
+    max-width: 1000PX;
+    text-align: center;
+    padding: 15px;
+    margin: 20px 0;
+    background-color: #fff;
+}
